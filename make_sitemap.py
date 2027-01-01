@@ -4,7 +4,7 @@ addresses only. lastmod is the "Updated" date that each product page shows; with
   python3 make_sitemap.py OUT.xml"""
 import json, re, sys, time, datetime, urllib.request
 W = "https://www.elitemockups.com"; UA = {"User-Agent": "Mozilla/5.0 (compatible; sitemap builder)"}
-PAGES = "about affiliate-program advertising-mockups apparel-mockups branding-mockups device-mockups editorial-mockups free-mockups help merchandise-mockups mockup-bundles motion-templates packaging-mockups poster-frame-mockups signage-mockups stock-photography".split()
+PAGES = "about affiliate-program advertising-mockups apparel-mockups beauty-mockups before-and-after branding-mockups construction-infrastructure-mockups device-mockups editorial-mockups entertainment-event-mockups fashion-mockups free-mockups healthcare-wellness-mockups help hospitality-food-mockups licensing merchandise-mockups mockup-bundles mockup-finder mockups-by-industry motion-templates packaging-mockups poster-frame-mockups professional-services-mockups retail-mockups signage-mockups sports-fitness-mockups stock-photography".split()
 
 
 def get(u):
